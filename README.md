@@ -46,7 +46,7 @@ AttireAI recommends the perfect outfit every morning based on your **body type**
 
 - Node.js v18+
 - Python 3.10+
-- Free OpenWeatherMap API key → [Sign up here](https://openweathermap.org/api)
+- Free OpenWeatherMap API key
 
 ### 1. Clone the repo
 
