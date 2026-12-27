@@ -21,7 +21,7 @@ AttireAI recommends the perfect outfit every morning based on your **body type**
 - 🤖 **AI recommendations** — Random Forest ML model ranks 6 outfits with confidence scores
 - 🧵 **Fabric advice** — suggests right fabrics based on actual temperature
 - 🔐 **Authentication** — register and login with JWT tokens and bcrypt password hashing
-- 👥 **Gender-aware** — Male / Female / Other with appropriate clothing for each
+- 👥 **Gender-aware** — Male / Female / Other
 - 💾 **Save outfits** — Love it and Save buttons store outfits permanently in database
 - 📋 **Outfit history** — Profile page shows all previously saved outfits
 - 🧩 **Onboarding quiz** — 4-step style quiz to personalise recommendations
